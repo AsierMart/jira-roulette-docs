@@ -3,45 +3,59 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Jira Roulette — Privacy Policy</title>
+    <title>Issue Roulette for Jira — Privacy Policy</title>
     <style>
-      body { font-family: system-ui, -apple-system, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #0f172a; }
+      body { font-family: system-ui, -apple-system, sans-serif; max-width: 740px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #0f172a; }
       h1, h2 { color: #1e1b4b; }
       code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; }
+      a { color: #4f46e5; }
     </style>
   </head>
   <body>
-    <h1>Privacy Policy — Jira Roulette</h1>
-    <p><strong>Last updated:</strong> December 2026</p>
+    <h1>Privacy Policy — Issue Roulette for Jira</h1>
+    <p><strong>Last updated:</strong> December 2026 · <strong>Publisher:</strong> asiermart</p>
 
-    <h2>1. Data Processing (Runs on Atlassian)</h2>
+    <h2>1. Jira Cloud App (Atlassian Forge — Runs on Atlassian)</h2>
     <p>
-      Jira Roulette for Jira Cloud runs entirely on Atlassian Forge infrastructure. The app reads Jira
-      issues, projects, priorities, types, and sprints exclusively within your Jira instance on behalf
-      of the logged-in user to display interactive spinning wheels.
+      The Atlassian Marketplace version of Issue Roulette for Jira runs entirely on Atlassian Forge
+      infrastructure. It reads Jira projects, issues, priorities, issue types, and sprints exclusively
+      within your Jira instance in the logged-in user's permission context. It contains <strong>no
+      advertisements, no third-party analytics, and no external data egress or storage</strong>.
     </p>
-
-    <h2>2. No External Storage or Third-Party Sharing</h2>
-    <p>
-      Jira Roulette does <strong>not</strong> transmit, store, sell, or share your Jira issues, user
-      details, or tokens with any external servers or third parties. All Jira API calls are executed
-      directly inside Atlassian's platform using Atlassian's official Forge APIs.
-    </p>
-
-    <h2>3. Permissions Used</h2>
     <ul>
-      <li><code>read:jira-work</code> — Read projects and issues to populate the roulette wheels.</li>
-      <li><code>write:jira-work</code> — Optional actions triggered explicitly by the user (assign issue to self or transition status).</li>
-      <li><code>read:jira-user</code> — Display the signed-in user's name and assign issues when requested.</li>
+      <li><code>read:jira-work</code> — Read projects, issues, sprint metadata, and workflow transitions to build the spinning wheels.</li>
+      <li><code>write:jira-work</code> — Optional user-triggered actions after a spin (assign issue to self or transition status).</li>
+      <li><code>read:jira-user</code> — Retrieve the signed-in user's account ID and display name for self-assignment.</li>
     </ul>
+
+    <h2>2. Android App (Google Play — <code>com.asiermart.issueroulette</code>)</h2>
+    <p>
+      The standalone Android app connects directly from your device to your Jira Cloud instance using
+      the domain, email, and API token you provide (or works offline in Demo Mode). Your Jira
+      credentials and Jira issue data are <strong>never sent to or stored on any server operated by
+      asiermart</strong>; optional "Remember" credentials are stored solely in local storage on your
+      own device and can be cleared at any time by switching back to Demo Mode or uninstalling the app.
+    </p>
+
+    <h2>3. Advertising on Android (Google AdMob)</h2>
+    <p>
+      The Android app displays advertisements provided by <strong>Google AdMob</strong> to support
+      free usage. Google AdMob may collect and process device identifiers (such as the Android
+      Advertising ID), IP address, app interaction data, and diagnostic information to serve and
+      measure ads in accordance with Google's Privacy Policy:
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer">https://policies.google.com/privacy</a>.
+      You can reset or limit personalized advertising at any time in your Android device's
+      <em>Settings → Google → Ads</em>.
+    </p>
 
     <h2>4. Data Retention &amp; Deletion</h2>
     <p>
-      Because Jira Roulette stores no personal or customer data externally, uninstalling the app from
-      Jira immediately ends all access to your Jira instance.
+      Because asiermart does not operate external backend databases or store customer data,
+      uninstalling the Jira Cloud app or clearing/uninstalling the Android app immediately removes
+      all locally stored preferences and ends access to your Jira instance.
     </p>
 
     <h2>5. Contact</h2>
-    <p>Published by <strong>asiermart</strong>. For privacy inquiries, contact: <a href="mailto:asierinternational@gmail.com">asierinternational@gmail.com</a></p>
+    <p>Published by <strong>asiermart</strong>. For privacy inquiries or deletion questions, contact: <a href="mailto:asierinternational@gmail.com">asierinternational@gmail.com</a></p>
   </body>
 </html>
